@@ -538,6 +538,10 @@ main, header, footer {
     padding-top: 0.2rem;
 }
 
+.exp-date.current {
+    color: var(--accent);
+}
+
 .exp-details h3 {
     font-size: 1.05rem;
     font-weight: 600;
