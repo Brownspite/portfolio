@@ -556,6 +556,33 @@ main, header, footer {
     line-height: 1.6;
 }
 
+.exp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-dim);
+    border: 1px solid var(--border-hover);
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.exp-link:hover {
+    background: var(--accent);
+    color: #0c0c0c;
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+.exp-link .social-icon {
+    width: 14px;
+    height: 14px;
+}
+
 /* --------------------------------------------------------------------------
    Projects — clean list rows
    -------------------------------------------------------------------------- */
